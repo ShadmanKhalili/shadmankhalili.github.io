@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Nine months: a first sketch for Solidaridad Bangladesh | Shadman Sakib Khalili</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0b3b3c;--ink:#10262a;--mute:#47605f;--sun:#ffc23d;--leaf:#1f7a4d;--clay:#b4472b;--mist:#eef5f3;--line:#cfdedb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:18px/1.55 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:#fff}
+::selection{background:var(--sun);color:var(--ink)}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);font-weight:800}
+h2{font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:800;margin-bottom:12px}
+h3{font-size:1.2rem;font-weight:600}
+a{color:inherit;text-underline-offset:3px}a:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+p{max-width:68ch;margin:.5em 0}
+header{background:var(--deep);color:#fff;padding:44px 0 36px}
+header p{color:#cfe5e1}
+.by{font-size:1rem;margin-bottom:22px}
+.note{border:1px solid #2f6a68;border-radius:10px;padding:10px 14px;display:inline-block;font-size:1rem;margin-top:16px}
+/* clocks */
+.clocks{margin-top:38px;position:relative;--lab:210px}
+.row{display:grid;grid-template-columns:var(--lab) 1fr;gap:14px;align-items:center;min-height:62px;border-top:1px solid #1e5655}
+.row b{display:block;line-height:1.2}.row small{color:#a9ccc7;font-size:.86rem;display:block;line-height:1.25}
+.track{position:relative;height:62px}
+.track:before{content:"";position:absolute;left:50%;width:9.375%;top:0;bottom:0;background:rgba(255,194,61,.2)}
+.bar{position:absolute;top:19px;height:24px;border-radius:4px;background:#6fc2a8;transform-origin:left;animation:grow .9s cubic-bezier(.16,1,.3,1) both}
+.bar.end{background:var(--sun)}
+@keyframes grow{from{transform:scaleX(.02)}}
+.axis .track{height:30px;font-size:.8rem;color:#a9ccc7}.axis .track:before{background:var(--sun)}
+.axis span{position:absolute;top:6px;transform:translateX(2px)}
+.axis em{position:absolute;left:50%;width:9.375%;top:5px;text-align:center;color:var(--ink);font-style:normal;font-weight:700;white-space:nowrap;display:flex;justify-content:center}
+.key{font-size:.95rem;margin-top:14px}.key i{display:inline-block;width:14px;height:14px;background:var(--sun);border-radius:3px;margin-right:6px;vertical-align:-2px}
+section{padding:66px 0 0}
+.sheet{width:100%;border-collapse:collapse;margin-top:18px}
+.sheet td,.sheet th{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.sheet th{font-size:.9rem;color:var(--mute)}
+.tag{display:inline-block;border-radius:20px;padding:1px 11px;font-size:.85rem;font-weight:700;white-space:nowrap}
+.rep{background:var(--leaf);color:#fff}.tar{background:var(--sun);color:var(--ink)}.col{border:2px dashed var(--clay);color:var(--clay)}
+.calc{display:grid;grid-template-columns:320px 1fr;gap:30px;background:var(--mist);border-radius:14px;padding:26px;margin-top:20px}
+label{display:block;margin-bottom:14px;font-weight:600}label output{float:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--deep)}
+.result{font-family:"Bricolage Grotesque";font-size:1.5rem;font-weight:800;line-height:1.2;margin:0 0 8px;max-width:none}
+svg{width:100%;height:auto;display:block}
+.phases{display:grid;grid-template-columns:repeat(3,1fr);margin-top:20px;border-top:5px solid var(--deep)}
+.phases>div{padding:16px 20px 0 0}.phases ul{padding-left:18px;margin:10px 0}.phases li{margin-bottom:8px}
+.when{color:var(--mute);font-weight:600}
+#q{font:inherit;width:100%;max-width:420px;padding:10px 14px;border:2px solid var(--deep);border-radius:8px;margin:12px 0}
+#lib{list-style:none;padding:0;margin:0}
+#lib li{display:grid;grid-template-columns:190px 1fr auto;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ask{background:var(--sun);border-radius:14px;padding:28px}.ask ol{max-width:72ch;padding-left:20px}.ask li{margin-bottom:8px}
+footer{margin-top:66px;background:var(--deep);color:#fff;padding:40px 0}
+@media(max-width:760px){body{font-size:17px}.clocks{--lab:1fr}.row{grid-template-columns:1fr;gap:0;padding-top:8px}.track{height:40px}.bar{top:8px}.axis>div:first-child{display:none}.axis em{left:44%;width:21%}.calc,.phases{grid-template-columns:1fr}.calc{padding:18px}#lib li{grid-template-columns:1fr;gap:4px}.sheet td{display:block;border:0;padding:2px 0}.sheet tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.sheet th{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}}
+</style></head><body>
+<header><div class="w">
+<p class="by">A first sketch by Shadman Sakib Khalili for the Knowledge Management and Learning Advisor role, Solidaridad Bangladesh</p>
+<h1>Nine months to show what works, and what pays.</h1>
+<p>Your programmes run on different clocks. The nine months of this role fall across all of them, so each one needs something different from the same system.</p>
+<div class="clocks" role="img" aria-label="Timeline: SAFAL ends September 2027; Green Dairy runs to December 2028; Circular Textiles to October 2028; Seed Partnership to October 2030. The role runs January to September 2027.">
+<div class="row axis"><div></div><div class="track"><span style="left:0">2023</span><span style="left:25%">2025</span><em>this role</em><span style="left:75%">2029</span><span style="left:92%">2031</span></div></div>
+<div class="row"><div><b>SAFAL for IWRM</b><small>EUR 7.0m. Ends with the role: closing evidence</small></div><div class="track"><div class="bar end" style="left:0;width:59.4%"></div></div></div>
+<div class="row"><div><b>Green Dairy Partnership</b><small>DKK 12.6m. Mid-course: proof toward 30/30</small></div><div class="track"><div class="bar" style="left:11.5%;width:63.5%"></div></div></div>
+<div class="row"><div><b>Circular Textiles</b><small>EUR 620k. Early: traceability data set-up</small></div><div class="track"><div class="bar" style="left:38.5%;width:34.4%"></div></div></div>
+<div class="row"><div><b>Bangladesh Seed Partnership</b><small>EUR 2.0m. First year: one shared framework</small></div><div class="track"><div class="bar" style="left:47.9%;width:50%"></div></div></div>
+</div>
+<p class="key"><i></i>The role, January to September 2027. Bars are drawn to scale. Oilseeds and tea work also belongs here; I did not find firm public dates for those projects.</p>
+<p class="note">Made only from public information. With your data and direction, I expect much of it to change and improve.</p>
+</div></header>
+
+<main class="w">
+<section><h2>Does it pay? Start with one model</h2>
+<p>A sheet like this for each business model, with every number marked by how much it can be relied on. Shown here for Green Dairy.</p>
+<table class="sheet"><tr><th>Question</th><th>What public sources say</th><th>Status</th></tr>
+<tr><td><b>Who is it for?</b></td><td>10,000 households in southwest Bangladesh</td><td><span class="tag rep">Reported</span></td></tr>
+<tr><td><b>Are women deciding on dairy income?</b></td><td>Women deciding on their own: 23.6% in 2025, 41.7% in 2026</td><td><span class="tag rep">Reported</span></td></tr>
+<tr><td><b>Does income rise?</b></td><td>Aim of 30% higher income</td><td><span class="tag tar">Target</span></td></tr>
+<tr><td><b>Do emissions fall?</b></td><td>Aim of 30% lower emissions</td><td><span class="tag tar">Target</span></td></tr>
+<tr><td><b>What does a household spend to adopt?</b></td><td>Not in what I could see. You may already hold it.</td><td><span class="tag col">To confirm</span></td></tr>
+<tr><td><b>How long until it pays back?</b></td><td>Needs cost, extra income and how many keep the practice</td><td><span class="tag col">To confirm</span></td></tr>
+</table></section>
+
+<section><h2>Try the payback yourself</h2>
+<p>A small working tool I built with AI tools. The starting numbers are examples I chose, not Solidaridad data. Move them.</p>
+<div class="calc"><div>
+<label>Cost to start, per household <output id="o1"></output><input type="range" id="c" min="2000" max="60000" step="1000" value="15000"></label>
+<label>Extra income a month <output id="o2"></output><input type="range" id="i" min="200" max="5000" step="100" value="1200"></label>
+<label>Extra running cost a month <output id="o3"></output><input type="range" id="r" min="0" max="3000" step="100" value="300"></label>
+<label>Households that keep going <output id="o4"></output><input type="range" id="k" min="20" max="100" step="5" value="70"></label>
+</div><div aria-live="polite"><p class="result" id="res"></p><svg id="ch" viewBox="0 0 600 260" aria-label="Money position per household over 36 months"></svg>
+<p class="when">Money position per household over 36 months, averaged over everyone enrolled. Red: not yet paid back. Green: ahead. No discounting.</p></div></div></section>
+
+<section><h2>Your nine months of outputs, put in order</h2>
+<p>The outputs are from your advert. The order is my proposal.</p>
+<div class="phases">
+<div><h3>Days 1 to 90</h3><p class="when">January to March: agree the rules</p><ul><li>Portfolio data and indicator audit</li><li>One set of indicator definitions, separating potential from achieved impact</li><li>Evaluation ToR framework, starting with SAFAL's end-line, which needs embassy approval in advance</li><li>First cross-project reflection session</li></ul></div>
+<div><h3>Days 91 to 180</h3><p class="when">April to June: build and test</p><ul><li>Knowledge and impact tracking strategy</li><li>Business case and BCR templates, tried on one model</li><li>Dashboard prototype with the PMEL team</li><li>Data checking protocol</li><li>Training on data stories</li></ul></div>
+<div><h3>Days 181 to 270</h3><p class="when">July to September: prove and hand over</p><ul><li>Evidence brief on flagship models, with investor-ready graphics</li><li>Repository filled, with owners and versions</li><li>Second reflection session</li><li>Value-based PMEL framework and handover notes</li></ul></div>
+</div></section>
+
+<section><h2>A starter repository, already searchable</h2>
+<p>Public items, sorted the way your advert asks: by project and type. Try "dairy", "target" or "women".</p>
+<input id="q" type="search" placeholder="Search the evidence" aria-label="Search the evidence"><ul id="lib"></ul></section>
+
+<section><div class="ask"><h2>What I would ask you in week one</h2>
+<ol><li>Which decision should the evidence change first: design, a funder, a buyer or policy?</li><li>Which business model matters most to you to prove this year?</li><li>What do field teams already collect, and where does it get stuck?</li><li>How do you count a household reached by more than one project?</li><li>What have donors or partners asked for that was hard to answer?</li></ol>
+<p>This is where the sketch would become your system, and much better than what I could make from outside.</p></div></section>
+</main>
+<footer><div class="w"><h2>Who made this</h2>
+<p>Shadman Sakib Khalili. BBA and MBA in Finance and Banking. 10+ years of professional experience. I led a full mid-term evaluation of a Danida project, designed a carbon credit baseline in a winning proposal, and have done field work in Satkhira and Khulna.</p>
+<p><a href="https://shadmankhalili.github.io/">My work: shadmankhalili.github.io</a></p>
+<p><small>Independent work, not commissioned or endorsed by Solidaridad. Dates and grant figures are from public records and may have changed.</small></p></div></footer>
+<script>
+const D=[["SAFAL","Dutch grant appraisal: five southwest districts, 90,000 farming households","Planned","https://static.rijksoverheid.nl/bz/bestanden/activity-appraisal-document-4000005937.pdf"],
+["Green Dairy","Danish foreign ministry: 30% higher income and 30% lower emissions aim","Target","https://um.dk/en/financing-emerging-and-developing-markets/cases-news/arla-foods-a-strong-partnership-is-building-a-more-sustainable-dairy-value-chain-in-bangladesh/"],
+["Green Dairy","News report: women's decisions on dairy income","Reported","https://unb.com.bd/category/Bangladesh/partnership-innovation-farmers-empowerment-can-drive-growth-salauddin-tuku/200163"],
+["Seed Partnership","Grant appraisal: one monitoring and learning framework, seed portal, knowledge system","Planned","https://static.rijksoverheid.nl/bz/bestanden/activity-appraisal-document-260001466.pdf"],
+["Circular Textiles","Launch report: traceability and decarbonisation","Reported","https://www.textiletoday.com.bd/circular-textiles-bangladesh-launched-to-strengthen-traceability-and-decarbonization"],
+["Textiles","Solidaridad Asia 2025 report: firms supported on science-based targets","Reported","https://www.solidaridadnetwork.org/annual_report/global-annual-report-2025/asia-2025/"],
+["Tea","Story: a women's tea cooperative in Thakurgaon","Reported","https://www.solidaridadnetwork.org/story/women-tea-cooperative-brews-a-bright-future-for-their-community/"],
+["Soybean","News report: coastal climate-resilient soybean work backed by HSBC","Reported","https://www.dhakatribune.com/business/banks/393265/hsbc-solidaridad-to-advance-climate-resilient"],
+["All projects","Solidaridad strategy 2026 to 2030: production, services, markets, governance","Planned","https://www.solidaridadnetwork.org/publications/solidaridad_strategy_2026-2030/"]];
+const C={Reported:"rep",Target:"tar",Planned:"col"},$=id=>document.getElementById(id);
+function lib(){const q=$("q").value.toLowerCase(),h=D.filter(d=>d.join(" ").toLowerCase().includes(q));
+$("lib").innerHTML=h.length?h.map(d=>`<li><b>${d[0]}</b><a href="${d[3]}" target="_blank" rel="noopener">${d[1]}</a><span><span class="tag ${C[d[2]]}">${d[2]}</span></span></li>`).join(""):"<li>Nothing matches. Try a project name.</li>"}
+function calc(){const c=+$("c").value,i=+$("i").value,r=+$("r").value,k=+$("k").value/100,n=(i-r)*k,t=v=>"Tk "+v.toLocaleString("en-IN");
+$("o1").value=t(c);$("o2").value=t(i);$("o3").value=t(r);$("o4").value=Math.round(k*100)+"%";
+const m=n>0?Math.ceil(c/n):0;
+$("res").textContent=n<=0?"Never pays back at these numbers.":(m<=36?`Pays back in month ${m}. `:`Not paid back within 3 years (month ${m}). `)+`Return in 3 years: ${(36*n/c).toFixed(1)} times the cost.`;
+const v=[...Array(36)].map((_,x)=>n*(x+1)-c),hi=Math.max(0,...v),lo=Math.min(0,...v),s=230/(hi-lo||1),z=10+hi*s;
+$("ch").innerHTML=v.map((y,x)=>`<rect x="${x*16.6+2}" y="${y>0?z-y*s:z}" width="12" height="${Math.abs(y)*s}" rx="2" fill="${y>=0?'#1f7a4d':'#b4472b'}"/>`).join("")+`<line x1="0" x2="600" y1="${z}" y2="${z}" stroke="#10262a"/><text x="2" y="256" font-size="13" fill="#47605f">Month 1</text><text x="598" y="256" font-size="13" fill="#47605f" text-anchor="end">Month 36</text>`}
+["c","i","r","k"].forEach(x=>$(x).oninput=calc);$("q").oninput=lib;calc();lib();
+</script></body></html>

@@ -82,7 +82,8 @@ footer a{color:var(--waste)}
 .test span{font-size:14px;color:var(--mute)}
 .test[aria-pressed=true]{background:var(--hold);border-color:var(--hold);color:#fff}.test[aria-pressed=true] span{color:#fff}
 .panel input{width:100%;border:2px solid var(--ink);border-radius:8px;padding:9px;margin-top:4px;background:#fff}
-@media (max-width:980px){.stage{height:auto;grid-template-columns:1fr;padding:24px 18px}.wall{grid-template-rows:none}.wall{grid-template-columns:repeat(2,1fr);gap:0 16px}.slot{min-height:176px}.gain{grid-template-columns:1fr}.q{grid-template-columns:28px 1fr}.q [lang=bn]{grid-column:2}.hint{display:none}}
+@media (max-width:980px){.stage{height:auto;grid-template-columns:minmax(0,1fr);padding:24px 18px}.intro{min-width:0}.wall{grid-template-rows:none;grid-template-columns:repeat(2,minmax(0,1fr))}.tag{padding-left:10px;padding-right:10px}.tag .name{font-size:17px;overflow-wrap:anywhere}.tag .foot{flex-wrap:wrap}.wall{grid-template-columns:repeat(2,1fr);gap:0 16px}.slot{min-height:176px}.gain{grid-template-columns:1fr}.q{grid-template-columns:28px 1fr}.q [lang=bn]{grid-column:2}.hint{display:none}}
+@media (max-width:430px){.marks{font-size:10.5px}#date{font-size:21px}}
 @media (prefers-reduced-motion:reduce){.tag{animation:none;transition:none}.panel,.ghost-tag{transition:none}}
 </style>
 </head>
